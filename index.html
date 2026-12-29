@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jayvee Ardina — IT Service Desk Specialist</title>
+  <meta name="description" content="Jayvee Ardina — IT Service Desk Specialist at DXC Technology. Tier 1/2 support for Windows, Microsoft 365, Active Directory and VPN. AWS Certified Cloud Practitioner.">
+  <meta property="og:title" content="Jayvee Ardina — IT Service Desk Specialist">
+  <meta property="og:description" content="IT Service Desk Specialist — Windows, Microsoft 365, Active Directory, VPN and ServiceNow.">
+  <meta property="og:image" content="assets/profile.jpg">
+  <meta name="theme-color" content="#0E1116">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230E1116'/%3E%3Ctext x='4' y='23' font-family='monospace' font-size='18' font-weight='700' fill='%233FB950'%3EJA%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ STATUS STRIP (sticky top bar) ============ -->
+  <header class="strip" id="top">
+    <div class="strip__inner">
+      <a href="#top" class="strip__brand mono" aria-label="Back to top">
+        <span class="dot dot--live" aria-hidden="true"></span> jayvee.ardina
+      </a>
+      <nav class="strip__nav mono" aria-label="Sections">
+        <a href="#about">/about</a>
+        <a href="#console">/console</a>
+        <a href="#experience">/experience</a>
+        <a href="#skills">/skills</a>
+        <a href="#projects">/projects</a>
+        <a href="#contact">/contact</a>
+      </nav>
+      <div class="strip__clock mono" aria-label="Local time in Quezon City">
+        QC <span id="clock">--:--:--</span> PHT
+      </div>
+    </div>
+    <div class="strip__progress" id="progress" aria-hidden="true"></div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero grid" id="about">
+      <div class="hero__text">
+        <p class="prompt mono"><span class="prompt__user">jayvee@ardina</span>:<span class="prompt__path">~</span>$ whoami</p>
+        <h1 class="hero__name">Jayvee<br>Ardina</h1>
+        <p class="hero__lede">
+          I keep enterprise users working — Windows, Microsoft&nbsp;365, Active&nbsp;Directory,
+          VPN and hardware issues, resolved within SLA.
+        </p>
+        <p class="hero__sub">
+          IT Service Desk Specialist at <strong>DXC Technology</strong>, handling Tier&nbsp;1/2 incidents and
+          service requests in ServiceNow against SLA targets.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="assets/Jayvee-Ardina-Resume.pdf" download>Download résumé (PDF)</a>
+          <a class="btn btn--ghost" href="#contact">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Spec row: plain facts, ruled, not cards -->
+    <section class="specs" aria-label="Quick facts">
+      <dl class="specs__row">
+        <div><dt class="mono">Support since</dt><dd>2019</dd></div>
+        <div><dt class="mono">Enterprise IT</dt><dd id="tenureYears">DXC, 2022–now</dd></div>
+        <div><dt class="mono">Certifications</dt><dd>3</dd></div>
+        <div><dt class="mono">Ticketing</dt><dd>ServiceNow</dd></div>
+      </dl>
+    </section>
+
+    <!-- ============ INTERACTIVE CONSOLE ============ -->
+    <section class="section grid" id="console">
+      <header class="section__head">
+        <h2>Prefer the command line? Ask the console.</h2>
+        <p class="muted">Type <code>help</code> to see commands. Press <kbd>/</kbd> anywhere to jump here. Arrow keys recall history; <kbd>Tab</kbd> completes.</p>
+      </header>
+
+      <div class="term" id="term">
+        <div class="term__bar mono">
+          <span>bash — jayvee@ardina</span>
+          <span class="muted" id="termStatus">ready</span>
+        </div>
+        <div class="term__body mono" id="termOut" aria-live="polite"></div>
+        <form class="term__input mono" id="termForm" autocomplete="off">
+          <label for="termIn"><span class="prompt__user">jayvee@ardina</span>:<span class="prompt__path">~</span>$</label>
+          <input id="termIn" type="text" spellcheck="false" aria-label="Terminal command">
+        </form>
+      </div>
+
+      <div class="chips" aria-label="Suggested commands">
+        <button class="chip mono" data-cmd="whoami">whoami</button>
+        <button class="chip mono" data-cmd="skills">skills</button>
+        <button class="chip mono" data-cmd="experience">experience</button>
+        <button class="chip mono" data-cmd="certs">certs</button>
+        <button class="chip mono" data-cmd="ticket">ticket</button>
+        <button class="chip mono" data-cmd="contact">contact</button>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE (log spine) ============ -->
+    <section class="section grid" id="experience">
+      <header class="section__head">
+        <h2>Customer-facing since 2019. Enterprise IT since 2022.</h2>
+        <p class="muted">Read it like a change log — newest entry first.</p>
+      </header>
+
+      <ol class="log">
+        <li class="log__item log__item--current">
+          <div class="log__time mono">2022-10 → <span class="signal">present</span></div>
+          <div class="log__body">
+            <h3>IT Service Desk Specialist <span class="muted">· DXC Technology</span></h3>
+            <p>Tier 1/2 technical support for enterprise users over phone, chat and ticketing.</p>
+            <ul>
+              <li>Troubleshoot Windows 10/11, Microsoft 365, VPN connectivity, Active Directory and computer hardware.</li>
+              <li>Manage incidents and service requests in ServiceNow while meeting defined SLA targets.</li>
+              <li>Trained new-hire agents on ticketing workflows and technical procedures.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="log__item">
+          <div class="log__time mono">2022-04 → 2022-09</div>
+          <div class="log__body">
+            <h3>Customer Service Representative <span class="muted">· Sykes</span></h3>
+            <p>Hospitality booking support — cancellations and accommodation arrangements via chat and phone.</p>
+            <ul>
+              <li>Arranged alternative accommodations when preferred hotels were unavailable.</li>
+              <li>Resolved complex booking issues while maintaining quality standards.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="log__item">
+          <div class="log__time mono">2019-12 → 2021-03</div>
+          <div class="log__body">
+            <h3>Customer Service Representative <span class="muted">· TaskUs</span></h3>
+            <ul>
+              <li>Handled billing inquiries via chat and email with a 90% resolution rate.</li>
+              <li>Processed account updates and adjustments while keeping data accurate and secure.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ SKILLS (filterable ruled table) ============ -->
+    <section class="section grid" id="skills">
+      <header class="section__head">
+        <h2>What I troubleshoot on every shift.</h2>
+        <p class="muted">Filter by how often I use it. "Learning" means hands-on study, not just reading.</p>
+      </header>
+
+      <div class="filters" role="group" aria-label="Filter skills">
+        <button class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" data-filter="daily" aria-pressed="false">Daily</button>
+        <button class="filter" data-filter="working" aria-pressed="false">Working</button>
+        <button class="filter" data-filter="learning" aria-pressed="false">Learning</button>
+      </div>
+
+      <div class="table-wrap">
+        <table class="skills">
+          <thead>
+            <tr><th>Area</th><th>Tools &amp; tasks</th><th>Use</th></tr>
+          </thead>
+          <tbody>
+            <tr data-level="daily"><td>Ticketing &amp; ITSM</td><td>ServiceNow ITSM · incident &amp; request management · SLA compliance</td><td><span class="lvl lvl--daily">Daily</span></td></tr>
+            <tr data-level="daily"><td>Endpoint</td><td>Windows 10/11 · hardware support · Remote Desktop</td><td><span class="lvl lvl--daily">Daily</span></td></tr>
+            <tr data-level="daily"><td>Identity</td><td>Active Directory</td><td><span class="lvl lvl--daily">Daily</span></td></tr>
+            <tr data-level="daily"><td>Productivity</td><td>Microsoft 365</td><td><span class="lvl lvl--daily">Daily</span></td></tr>
+            <tr data-level="daily"><td>Network access</td><td>VPN troubleshooting</td><td><span class="lvl lvl--daily">Daily</span></td></tr>
+            <tr data-level="working"><td>Process</td><td>Root cause analysis · documentation · new-hire training</td><td><span class="lvl lvl--working">Working</span></td></tr>
+            <tr data-level="working"><td>People</td><td>Customer service · de-escalation over phone, chat, email</td><td><span class="lvl lvl--working">Working</span></td></tr>
+            <tr data-level="learning"><td>Scripting</td><td>PowerShell (basic) · Python (basic)</td><td><span class="lvl lvl--learning">Learning</span></td></tr>
+            <tr data-level="learning"><td>Cloud</td><td>AWS core services — IAM, EC2, S3, VPC</td><td><span class="lvl lvl--learning">Learning</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS (placeholders styled as tickets) ============ -->
+    <section class="section grid" id="projects">
+      <header class="section__head">
+        <h2>Projects are in the queue. Here are the open tickets.</h2>
+        <p class="muted">These are placeholders. Each one gets closed with a live demo and a write-up when it ships.</p>
+      </header>
+
+      <div class="tickets">
+        <!-- PLACEHOLDER: palitan ang laman kapag tapos na ang project. Lagyan ng link sa demo at GitHub. -->
+        <article class="ticket">
+          <div class="ticket__meta mono">
+            <span>PRJ-0001</span>
+            <span class="state state--planned">In progress</span>
+          </div>
+          <h3>This website</h3>
+          <p>My personal site, hand-built from scratch with an interactive console you can type into.</p>
+          <p class="ticket__stack mono">HTML · CSS · JavaScript</p>
+        </article>
+
+        <!-- PLACEHOLDER -->
+        <article class="ticket">
+          <div class="ticket__meta mono">
+            <span>PRJ-0002</span>
+            <span class="state state--planned">Planned</span>
+          </div>
+          <h3>PowerShell help desk toolkit</h3>
+          <p>Scripts for the Tier 1 fixes I repeat most, with notes on when each one is safe to run.</p>
+          <p class="ticket__stack mono">PowerShell · Windows · AD</p>
+        </article>
+
+        <!-- PLACEHOLDER: open slot -->
+        <article class="ticket ticket--open">
+          <div class="ticket__meta mono">
+            <span>PRJ-0003</span>
+            <span class="state state--open">Open slot</span>
+          </div>
+          <h3>Next project</h3>
+          <p>Reserved for the next build. If you have a small IT or cloud problem worth solving, this slot can be yours.</p>
+          <p class="ticket__stack mono">TBD</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ CERTIFICATIONS & EDUCATION ============ -->
+    <section class="section grid" id="certs">
+      <header class="section__head">
+        <h2>Certified on cloud and security fundamentals.</h2>
+      </header>
+      <div class="table-wrap">
+        <table class="certs">
+          <thead><tr><th>Credential</th><th>Issuer</th><th class="num">Year</th></tr></thead>
+          <tbody>
+            <tr><td>AWS Certified Cloud Practitioner</td><td>Amazon Web Services</td><td class="num mono">2026</td></tr>
+            <tr><td>Microsoft Certified: Security, Compliance, and Identity Fundamentals</td><td>Microsoft</td><td class="num mono">2026</td></tr>
+            <tr><td>Civil Service Professional Examination</td><td>Civil Service Commission</td><td class="num mono">2023</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="edu muted">
+        <span class="mono">EDU</span> BS Information Technology, 2 years completed — ICCT Colleges (2015–2017) ·
+        Krus na Ligas High School (2015)
+      </p>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <div class="contact__inner">
+        <figure class="contact__me">
+          <picture>
+            <source srcset="assets/profile-small.webp" type="image/webp">
+            <img src="assets/profile-small.jpg" alt="Jayvee Ardina" width="320" height="320" loading="lazy">
+          </picture>
+          <figcaption class="mono">
+            <strong>Jayvee Ardina</strong>
+            <span>IT Service Desk Specialist</span>
+            <span>Quezon City, PH</span>
+            <span><span id="tenure">since Oct 2022</span> at DXC</span>
+          </figcaption>
+        </figure>
+        <div class="contact__main">
+          <p class="mono muted">Open to IT support and service desk opportunities.</p>
+          <button class="contact__email" id="copyEmail" data-email="jayveeardina2@gmail.com" aria-label="Copy email address">
+            <span class="contact__addr">jayveeardina2<wbr>@gmail.com</span>
+            <span class="contact__hint mono">click to copy</span>
+          </button>
+          <ul class="contact__links mono">
+            <li><a href="mailto:jayveeardina2@gmail.com">email</a></li>
+            <li><a href="https://www.linkedin.com/in/jayvee-ardina" target="_blank" rel="noopener">linkedin</a></li>
+            <li><a href="assets/Jayvee-Ardina-Resume.pdf" download>résumé.pdf</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot mono">
+    <span>© <span id="year">2026</span> Jayvee Ardina</span>
+    <span class="muted">Hand-built with HTML, CSS and JavaScript.</span>
+  </footer>
+
+  <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
